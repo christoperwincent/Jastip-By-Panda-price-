@@ -1,0 +1,145 @@
+
+<h2 class="sr-only">Mockup landing page Jastip by Panda dengan tema hijau bambu dan kalkulator estimasi biaya</h2>
+
+<div style="background: #F3FAF0; padding: 0; font-family: var(--font-sans); position: relative; overflow: hidden;">
+
+  <!-- Nav -->
+  <div style="display:flex; align-items:center; justify-content:space-between; padding:14px 24px; background:#FFFFFF; border-bottom:0.5px solid rgba(40,80,40,0.12); position:relative; z-index:2;">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <div style="width:36px; height:36px; border-radius:50%; background:#E8F5E0; display:flex; align-items:center; justify-content:center; overflow:hidden; border:1.5px solid #6FA83C;">
+        <i class="ti ti-panda" style="font-size:20px; color:#3D7A1F;" aria-hidden="true"></i>
+      </div>
+      <span style="font-family: var(--font-serif); font-size:18px; font-weight:500; color:#1F4D14;">jastip by panda</span>
+    </div>
+    <span style="font-size:12px; color:#5C8A4A;">titip beli dari China</span>
+  </div>
+
+  <!-- Hero with bamboo decoration -->
+  <div style="padding: 36px 24px 28px; background:#F3FAF0; border-bottom:0.5px solid rgba(40,80,40,0.12); position:relative;">
+
+    <!-- decorative bamboo stalks, right side -->
+    <svg width="90" height="220" viewBox="0 0 90 220" style="position:absolute; right:0; top:0; opacity:0.9;" aria-hidden="true">
+      <rect x="20" y="0" width="16" height="220" rx="8" fill="#8FCB5C"/>
+      <rect x="20" y="38" width="16" height="5" fill="#5C8A4A"/>
+      <rect x="20" y="92" width="16" height="5" fill="#5C8A4A"/>
+      <rect x="20" y="146" width="16" height="5" fill="#5C8A4A"/>
+      <rect x="20" y="200" width="16" height="5" fill="#5C8A4A"/>
+      <ellipse cx="14" cy="60" rx="16" ry="6" fill="#7BC44A" transform="rotate(-30 14 60)"/>
+      <ellipse cx="50" cy="120" rx="16" ry="6" fill="#7BC44A" transform="rotate(25 50 120)"/>
+      <ellipse cx="10" cy="170" rx="14" ry="5" fill="#7BC44A" transform="rotate(-20 10 170)"/>
+      <rect x="55" y="20" width="14" height="200" rx="7" fill="#A3D873"/>
+      <rect x="55" y="64" width="14" height="4" fill="#6FA83C"/>
+      <rect x="55" y="118" width="14" height="4" fill="#6FA83C"/>
+      <rect x="55" y="172" width="14" height="4" fill="#6FA83C"/>
+      <ellipse cx="75" cy="40" rx="14" ry="5" fill="#8FCB5C" transform="rotate(30 75 40)"/>
+      <ellipse cx="40" cy="150" rx="14" ry="5" fill="#8FCB5C" transform="rotate(-25 40 150)"/>
+    </svg>
+
+    <p style="font-size:13px; letter-spacing:0.02em; color:#3D7A1F; margin:0 0 10px; font-weight:500; position:relative; z-index:1;">jastip dari China, langsung ke kosmu</p>
+    <h1 style="font-family: var(--font-serif); font-size:28px; line-height:1.3; color:#1F4D14; margin:0 0 12px; max-width:420px; position:relative; z-index:1;">titip beli apa aja, panda yang antar sampai kamar asramamu</h1>
+    <p style="font-size:15px; color:#4D6B43; margin:0 0 26px; max-width:400px; line-height:1.6; position:relative; z-index:1;">perlengkapan kuliah, alat tulis, sampai kebutuhan harian dari Taobao dan toko China lainnya.</p>
+
+    <!-- Calculator -->
+    <div style="background:#FFFFFF; border-radius:14px; border:0.5px solid rgba(40,80,40,0.15); padding:20px 20px 16px; max-width:400px; position:relative; z-index:1;">
+      <p style="font-size:13px; color:#3D7A1F; margin:0 0 14px; font-weight:500;">hitung estimasi biayamu</p>
+
+      <label style="display:block; font-size:12px; color:#5C8A4A; margin-bottom:4px;">harga barang (RMB)</label>
+      <input type="number" id="harga" value="100" min="0" style="width:100%; margin-bottom:12px; border-color:rgba(40,80,40,0.25);" />
+
+      <label style="display:block; font-size:12px; color:#5C8A4A; margin-bottom:4px;">berat (kg)</label>
+      <input type="range" id="berat" min="0.1" max="7" step="0.1" value="1" style="width:100%;" />
+      <div style="display:flex; justify-content:space-between; margin:2px 0 14px;">
+        <span style="font-size:11px; color:#8AAE7C;">0.1 kg</span>
+        <span id="berat-out" style="font-size:13px; font-weight:500; color:#1F4D14;">1 kg</span>
+        <span style="font-size:11px; color:#8AAE7C;">7 kg</span>
+      </div>
+
+      <div style="border-top:0.5px solid rgba(40,80,40,0.12); padding-top:12px; display:flex; align-items:baseline; justify-content:space-between;">
+        <span style="font-size:13px; color:#5C8A4A;">estimasi total</span>
+        <span id="total-out" style="font-size:22px; font-weight:500; color:#3D7A1F;">Rp 383.500</span>
+      </div>
+    </div>
+
+    <button id="cta-hero" style="margin-top:18px; background:#4F9A2A; color:#FFFFFF; border:none; padding:10px 20px; border-radius:8px; font-size:14px; font-weight:500; position:relative; z-index:1;"><i class="ti ti-brand-whatsapp" style="font-size:16px; vertical-align:-3px; margin-right:6px;" aria-hidden="true"></i>chat via WhatsApp</button>
+  </div>
+
+  <!-- How it works -->
+  <div style="padding:28px 24px; background:#FFFFFF; border-bottom:0.5px solid rgba(40,80,40,0.12);">
+    <p style="font-size:13px; color:#3D7A1F; font-weight:500; margin:0 0 16px;">cara order, 3 langkah</p>
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:16px;">
+      <div>
+        <i class="ti ti-link" style="font-size:22px; color:#4F9A2A;" aria-hidden="true"></i>
+        <p style="font-size:14px; font-weight:500; color:#1F4D14; margin:10px 0 4px;">kirim link barang</p>
+        <p style="font-size:13px; color:#5C8A4A; margin:0; line-height:1.5;">dari Taobao atau toko China lainnya</p>
+      </div>
+      <div>
+        <i class="ti ti-receipt" style="font-size:22px; color:#4F9A2A;" aria-hidden="true"></i>
+        <p style="font-size:14px; font-weight:500; color:#1F4D14; margin:10px 0 4px;">terima rincian harga</p>
+        <p style="font-size:13px; color:#5C8A4A; margin:0; line-height:1.5;">total sudah termasuk semua biaya</p>
+      </div>
+      <div>
+        <i class="ti ti-package" style="font-size:22px; color:#4F9A2A;" aria-hidden="true"></i>
+        <p style="font-size:14px; font-weight:500; color:#1F4D14; margin:10px 0 4px;">barang sampai ke kos</p>
+        <p style="font-size:13px; color:#5C8A4A; margin:0; line-height:1.5;">diantar langsung ke asrama kampus</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Categories with bamboo divider -->
+  <div style="padding:28px 24px; background:#F3FAF0; border-bottom:0.5px solid rgba(40,80,40,0.12); position:relative;">
+    <svg width="100%" height="14" viewBox="0 0 600 14" style="position:absolute; top:0; left:0;" aria-hidden="true" preserveAspectRatio="none">
+      <rect x="0" y="0" width="600" height="14" fill="#8FCB5C" opacity="0.5"/>
+    </svg>
+    <p style="font-size:13px; color:#3D7A1F; font-weight:500; margin:14px 0 16px;">paling sering dicari mahasiswa baru</p>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px;">
+      <div style="background:#FFFFFF; border:0.5px solid rgba(40,80,40,0.15); border-radius:10px; padding:14px;">
+        <i class="ti ti-bed" style="font-size:18px; color:#3D7A1F;" aria-hidden="true"></i>
+        <p style="font-size:13px; color:#1F4D14; margin:8px 0 0;">perlengkapan asrama</p>
+      </div>
+      <div style="background:#FFFFFF; border:0.5px solid rgba(40,80,40,0.15); border-radius:10px; padding:14px;">
+        <i class="ti ti-pencil" style="font-size:18px; color:#3D7A1F;" aria-hidden="true"></i>
+        <p style="font-size:13px; color:#1F4D14; margin:8px 0 0;">alat tulis & kuliah</p>
+      </div>
+      <div style="background:#FFFFFF; border:0.5px solid rgba(40,80,40,0.15); border-radius:10px; padding:14px;">
+        <i class="ti ti-droplet" style="font-size:18px; color:#3D7A1F;" aria-hidden="true"></i>
+        <p style="font-size:13px; color:#1F4D14; margin:8px 0 0;">kebutuhan harian</p>
+      </div>
+      <div style="background:#FFFFFF; border:0.5px solid rgba(40,80,40,0.15); border-radius:10px; padding:14px;">
+        <i class="ti ti-dots" style="font-size:18px; color:#3D7A1F;" aria-hidden="true"></i>
+        <p style="font-size:13px; color:#1F4D14; margin:8px 0 0;">lainnya, tanya aja</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trust footer -->
+  <div style="padding:24px 24px 32px; background:#FFFFFF; text-align:center;">
+    <p style="font-size:13px; color:#5C8A4A; margin:0 0 14px;">sudah dipakai puluhan mahasiswa baru di SCUT setiap semester</p>
+    <button id="cta-footer" style="background:transparent; color:#3D7A1F; border:0.5px solid #4F9A2A; padding:9px 18px; border-radius:8px; font-size:14px; font-weight:500;">chat dulu, gratis tanya-tanya</button>
+  </div>
+
+</div>
+
+<script>
+const harga = document.getElementById('harga');
+const berat = document.getElementById('berat');
+const beratOut = document.getElementById('berat-out');
+const totalOut = document.getElementById('total-out');
+
+function hitung() {
+  const h = parseFloat(harga.value) || 0;
+  const b = parseFloat(berat.value) || 0;
+  const ongkir = b * 235000;
+  const serviceFee = (h * 8.7) * 0.1 + ongkir * 0.1;
+  const jastipFee = 15000;
+  const total = (h * 8.7) + ongkir + serviceFee + jastipFee;
+  beratOut.textContent = b.toFixed(1) + ' kg';
+  totalOut.textContent = 'Rp ' + Math.round(total).toLocaleString('id-ID');
+}
+
+harga.addEventListener('input', hitung);
+berat.addEventListener('input', hitung);
+hitung();
+
+document.getElementById('cta-hero').addEventListener('click', () => sendPrompt('Buatkan halaman HTML lengkap untuk Jastip by Panda yang siap diupload ke hosting'));
+document.getElementById('cta-footer').addEventListener('click', () => sendPrompt('Apa saja testimoni atau social proof yang bagus untuk Jastip by Panda?'));
+</script>
